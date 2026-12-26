@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#07111c">
+  <title>ARGOS ACADEMY</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient"></div>
+
+  <main id="loginView" class="login-wrap">
+    <section class="login-card">
+      <div class="mini-mark">A</div>
+      <p class="eyebrow">ARGOS TEAM / LEARNING DIVISION</p>
+      <h1>ARGOS <span>ACADEMY</span></h1>
+      <p class="muted">ورود به مرکز آموزش امنیت سایبری</p>
+
+      <form id="loginForm">
+        <label for="sitePassword">رمز ورود</label>
+        <input id="sitePassword" type="password"
+          autocomplete="current-password"
+          placeholder="رمز ورود سایت را وارد کنید" required>
+        <button type="submit" id="loginButton">
+          ورود به آکادمی <b>←</b>
+        </button>
+        <p id="loginMessage" class="message" aria-live="polite"></p>
+      </form>
+
+      <p class="tiny">دسترسی آموزشی برای اعضای مجاز</p>
+    </section>
+  </main>
+
+  <div id="academyView" class="hidden">
+    <header class="topbar">
+      <a class="brand" href="#home">
+        <span class="brand-mark">A</span>
+        <span>ARGOS <b>ACADEMY</b></span>
+      </a>
+      <nav>
+        <a href="#courses">آموزش‌ها</a>
+        <a href="#roadmap">مسیر یادگیری</a>
+        <a href="#rules">قوانین آزمایشگاه</a>
+      </nav>
+      <button id="logoutButton" class="outline-btn">خروج</button>
+    </header>
+
+    <section id="home" class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">LEARN • BUILD • DEFEND</p>
+        <h1>دانش، <span>قدرتِ دفاع</span> است.</h1>
+        <p>
+          به مرکز یادگیری آرگوس خوش آمدی. از مبانی شبکه تا امنیت وب،
+          تحلیل تهدید و آزمایشگاه هک اخلاقی را قدم‌به‌قدم یاد بگیر.
+        </p>
+        <a class="primary-link" href="#courses">
+          مشاهده مسیرهای آموزشی <b>←</b>
+        </a>
+      </div>
+
+      <div class="hero-emblem">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="core-logo">A<span>●</span></div>
+        <small>ARGOS / EST. 2026</small>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div><strong>۲۵</strong><span>مسیر آموزشی</span></div>
+      <div><strong>۰۱</strong><span>مسیر یادگیری یکپارچه</span></div>
+      <div><strong>۱۰۰٪</strong><span>محتوای آموزشی رایگان</span></div>
+    </section>
+
+    <section id="courses" class="section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">TRAINING LIBRARY</p>
+          <h2>کتابخانه آموزش‌ها</h2>
+          <p class="muted">
+            یک مسیر منظم از پایه تا مباحث پیشرفته؛
+            هر درس با تمرین و نکته‌های دفاعی.
+          </p>
+        </div>
+        <input id="courseSearch" class="search"
+          placeholder="جست‌وجوی آموزش..."
+          aria-label="جست‌وجوی آموزش">
+      </div>
+      <div id="courseGrid" class="course-grid"></div>
+    </section>
+
+    <section id="roadmap" class="section roadmap">
+      <p class="eyebrow">YOUR LEARNING PATH</p>
+      <h2>مسیر پیشنهادی یادگیری</h2>
+      <div class="roadmap-line">
+        <span>مبانی کامپیوتر</span><i>→</i>
+        <span>شبکه و لینوکس</span><i>→</i>
+        <span>برنامه‌نویسی</span><i>→</i>
+        <span>امنیت پایه</span><i>→</i>
+        <span>آزمایشگاه اخلاقی</span>
+      </div>
+    </section>
+
+    <section id="rules" class="section rules">
+      <div>
+        <p class="eyebrow">AUTHORIZED PRACTICE ONLY</p>
+        <h2>قوانین آزمایشگاه آرگوس</h2>
+      </div>
+      <ul>
+        <li>تمرین عملی فقط روی دستگاه، شبکه یا برنامه‌ای انجام شود که مالک آن هستی یا اجازه روشن و معتبر داری.</li>
+        <li>از اطلاعات واقعی دیگران استفاده نکن؛ برای تمرین، داده و حساب آزمایشی بساز.</li>
+        <li>هدف هر تمرین، شناخت ریسک، ثبت شواهد و یادگیری روش پیشگیری و اصلاح است.</li>
+        <li>هرگز آموخته‌ها را برای دسترسی غیرمجاز، تخریب، سرقت اطلاعات یا پنهان‌کاری به کار نبر.</li>
+      </ul>
+    </section>
+
+    <footer>
+      ARGOS ACADEMY
+      <span>— Learn responsibly. Defend intelligently.</span>
+    </footer>
+  </div>
+
+  <dialog id="courseDialog">
+    <button class="dialog-close" id="closeDialog" aria-label="بستن">×</button>
+    <div id="courseDetail"></div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
